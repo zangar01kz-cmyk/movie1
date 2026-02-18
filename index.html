@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <button onclick="showPage('home')">Басты бет</button>
+        <button onclick="showPage('search-page')">Іздеу</button>
+        <button onclick="showPage('favorites')">Таңдаулы (Recommendation) ❤️</button>
+    </nav>
+
+    <section id="home" class="page">
+        <h1>Популярный кинолар</h1>
+        <div id="popular-list" class="movie-grid"></div>
+    </section>
+
+    <section id="search-page" class="page" style="display:none;">
+        <div class="search-box">
+            <input type="text" id="query" placeholder="Кино атын жазыңыз...">
+            <button onclick="searchMovies()">Іздеу</button>
+        </div>
+        <div id="search-results" class="movie-grid"></div>
+    </section>
+
+    <section id="favorites" class="page" style="display:none;">
+        <h1>Your Recommendations</h1>
+        <div id="fav-list" class="movie-grid"></div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
